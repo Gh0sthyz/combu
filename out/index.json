@@ -1,0 +1,114 @@
+{
+ "atualizado": "2026-12-07T16:54:59+00:00",
+ "fonte": "ANP - Levantamento de Preços de Combustíveis",
+ "ufs": {
+  "AL": {
+   "postos": 63,
+   "com_coordenadas": 4
+  },
+  "BA": {
+   "postos": 282,
+   "com_coordenadas": 34
+  },
+  "CE": {
+   "postos": 150,
+   "com_coordenadas": 22
+  },
+  "ES": {
+   "postos": 120,
+   "com_coordenadas": 24
+  },
+  "GO": {
+   "postos": 211,
+   "com_coordenadas": 58
+  },
+  "MA": {
+   "postos": 150,
+   "com_coordenadas": 17
+  },
+  "MG": {
+   "postos": 590,
+   "com_coordenadas": 104
+  },
+  "MT": {
+   "postos": 118,
+   "com_coordenadas": 28
+  },
+  "PA": {
+   "postos": 141,
+   "com_coordenadas": 13
+  },
+  "PE": {
+   "postos": 220,
+   "com_coordenadas": 42
+  },
+  "PI": {
+   "postos": 78,
+   "com_coordenadas": 15
+  },
+  "PR": {
+   "postos": 361,
+   "com_coordenadas": 53
+  },
+  "RJ": {
+   "postos": 430,
+   "com_coordenadas": 105
+  },
+  "RN": {
+   "postos": 60,
+   "com_coordenadas": 8
+  },
+  "RO": {
+   "postos": 68,
+   "com_coordenadas": 8
+  },
+  "RS": {
+   "postos": 399,
+   "com_coordenadas": 56
+  },
+  "SP": {
+   "postos": 1612,
+   "com_coordenadas": 394
+  },
+  "SC": {
+   "postos": 230,
+   "com_coordenadas": 53
+  },
+  "MS": {
+   "postos": 65,
+   "com_coordenadas": 31
+  },
+  "TO": {
+   "postos": 36,
+   "com_coordenadas": 6
+  },
+  "PB": {
+   "postos": 86,
+   "com_coordenadas": 14
+  },
+  "AM": {
+   "postos": 58,
+   "com_coordenadas": 10
+  },
+  "AC": {
+   "postos": 15,
+   "com_coordenadas": 2
+  },
+  "SE": {
+   "postos": 42,
+   "com_coordenadas": 1
+  },
+  "AP": {
+   "postos": 33,
+   "com_coordenadas": 7
+  },
+  "RR": {
+   "postos": 15,
+   "com_coordenadas": 7
+  },
+  "DF": {
+   "postos": 51,
+   "com_coordenadas": 23
+  }
+ }
+}
