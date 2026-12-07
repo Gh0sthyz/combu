@@ -78,10 +78,17 @@ def main():
     a = argparse.ArgumentParser(); a.add_argument("--csv", action="append", default=[]); a.add_argument("--mes"); a.add_argument("--coords"); a.add_argument("--geocode", action="store_true"); a.add_argument("--out", default="out"); a.add_argument("--max-geocode", type=int, default=300)
     o = a.parse_args(); texts = [decode(open(p, "rb").read()) for p in o.csv]
     if not texts:
-        ano, mes = (o.mes or datetime.now().strftime("%Y-%m")).split("-")
+        ano, mes = map(int, (o.mes or datetime.now().strftime("%Y-%m")).split("-"))
         for g in ("gasolina-etanol", "diesel-gnv"):
-            try: texts.append(decode(get(BASE.format(ano=ano, mes=mes, grupo=g))))
-            except Exception as e: print("Falha ao baixar", g, e, file=sys.stderr)
+            for _ in range(14):  # volta mês a mês até achar um arquivo publicado
+                achou = False
+                for suf in ("", "/@@download/file"):
+                    url = BASE.format(ano=ano, mes=f"{mes:02d}", grupo=g) + suf
+                    try: texts.append(decode(get(url))); print("Baixado:", url); achou = True; break
+                    except Exception as e: print("Sem arquivo em", url, "-", e, file=sys.stderr)
+                if achou: break
+                mes -= 1
+                if mes == 0: mes, ano = 12, ano - 1
     if not texts: sys.exit("Sem CSV. Baixe os arquivos no portal da ANP e use --csv.")
     postos = ler_precos(texts); print(len(postos), "postos com preço")
     try: co = ler_coords(o.coords)
